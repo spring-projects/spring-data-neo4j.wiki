@@ -1,1 +1,1 @@
-Welcome to the spring-data-neo4j wiki!
+Welcome to the spring-data-graph wiki!
