@@ -49,7 +49,7 @@ Ticket Completion Checklist
 
 OGM Release Checklist
 ===
-1. [ ] Add a new entry to `CHANGES.txt` with the target release version. Collate changes from commit history.
+1. [ ] Verify `CHANGES.txt` has no missing entries (Check commit history).
 1. [ ] Generate and review the reference documentation for content and consistency with the new changes being made.
 1. [ ] Ensure the CI server successfully passes all builds: https://build.neohq.net. 
 1. [ ] Email/Slack message the Neo4j Release Engineering Team (Lasse) requesting a release of the version specified in the change log.
