@@ -85,8 +85,8 @@ SDN Release Checklist
   1. [ ] Update the SDN Movies https://github.com/neo4j-examples/movies-java-spring-data-neo4j-4 sample application on `master`
   1. [ ] Update Spring Data Examples https://github.com/spring-projects/spring-data-examples sample application on `master`.
   1. [ ] Verify and if required, update the Spring Data Neo4j Homepage (http://projects.spring.io/spring-data-neo4j). To do this you will need to use branch: https://github.com/spring-projects/spring-data-neo4j/tree/gh-pages
-  1. [ ] Verify and update the Spring Getting Started Guide (https://spring.io/guides/gs/accessing-data-neo4j/). To do this *WHERE IS THIS?*
-  1. [ ] Verify and update the Spring Accessing Neo4j with REST Guide (https://spring.io/guides/gs/accessing-neo4j-data-rest/). To do this *WHERE IS THIS?*
+  1. [ ] Verify and update the Spring Getting Started Guide (https://spring.io/guides/gs/accessing-data-neo4j/). To do this https://github.com/spring-guides/gs-accessing-data-neo4j
+  1. [ ] Verify and update the Spring Accessing Neo4j with REST Guide (https://spring.io/guides/gs/accessing-neo4j-data-rest/). To do this https://github.com/spring-guides/gs-accessing-neo4j-data-rest
   1. [ ] Verify and update the SDN Cineasts (https://github.com/neo4j-examples/sdn4-cineasts) sample project on `master`.
 1. [ ] Notify Oliver that SDN is ready to be released via email/skype.
 1. [ ] Verify after 24 hours that the Spring Data build process has updated all the versions in `spring-data-neo4j/pom.xml`.
