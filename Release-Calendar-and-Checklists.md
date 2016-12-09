@@ -61,7 +61,7 @@ OGM Release Checklist
     1. [ ] update `build.gradle` with the newly released OGM version.
     1. [ ] Double check application runs without issues (manually hit the endpoints)
     1. [ ] Reread documentation to make sure it is consistent with incoming changes.
-  1. [ ]For all relevant branches of SDN that the newly released OGM affects:
+  1. [ ] For all relevant branches of SDN that the newly released OGM affects:
     1. [ ] Update the SDN sub-module `pom.xml`’s with the new version of OGM available in Maven Central.
     1. [ ] Verify build and tests pass and commit/push
     1. [ ] Verify the CI server successfully builds the branch: https://build.spring.io/browse/SPRINGDATA-DATAGRAPH/branches.
