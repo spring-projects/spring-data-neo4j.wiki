@@ -57,7 +57,7 @@ OGM Release Checklist
 1. [ ] Bump the version in the `pom.xml` (e.g. from 2.1.0-SNAPSHOT to 2.1.1-SNAPSHOT). 
 1. [ ] Email/Slack message the Neo4j Release Engineering Team (Lasse) requesting a new snapshot version be published.
 1. [ ] Update downstream dependencies
-  1. [ ] Update the Neo4j OGM University https://github.com/neo4j-examples/neo4j-ogm-university sample application on `master` and `embedded` branches:
+  1. [ ] Update the Neo4j OGM University https://github.com/neo4j-examples/neo4j-ogm-university sample application on `master`, 'http' and `embedded` branches:
     1. [ ] update `build.gradle` with the newly released OGM version.
     1. [ ] Double check application runs without issues (manually hit the endpoints)
     1. [ ] Reread documentation to make sure it is consistent with incoming changes.
