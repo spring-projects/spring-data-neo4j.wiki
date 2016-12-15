@@ -10,7 +10,7 @@ Release Calendar
 | Neo4j OGM 2.1.0.M01 | 21st Nov ’16 | Neo4j 2.3.8/3.0.7, Bolt 1.0.6 | Released |
 | Neo4j OGM 2.1.0.RC1 | 25th Nov ’16 | Neo4j 2.3.8/3.0.7, Bolt 1.0.6 | Released |
 | Spring Data Neo4j 4.2.0.RC1  (Ingalls) | 2nd Dec ’16 | Neo4j OGM 2.1.0.RC1 |  |
-| Neo4j 3.1.0 | 13th Dec ’16 | | |
+| Neo4j 3.1.0 | 13th Dec ’16 | | Released |
 | Spring Data Neo4j 4.1.6.RELEASE  (Hopper SR5) | 14th Dec ’16 | Neo4j OGM 2.0.6 |  |
 | Spring Boot 1.4.3.RELEASE | 15th Dec ’16 | Spring Data Neo4j 4.1.6.RELEASE |  |
 | Neo4j OGM 2.1.0 | 16th Dec ’16 |  Neo4J 2.3.8/3.0.7/3.1.0, Bolt 1.1.0 |  |
