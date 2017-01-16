@@ -9,14 +9,14 @@ Release Calendar
 | Spring Data Neo4j 5.0.0.M1 (Kay) | 18th Nov ’16 | Neo4j OGM 2.1.0.M1 | Released |
 | Neo4j OGM 2.1.0.M01 | 21st Nov ’16 | Neo4j 2.3.8/3.0.7, Bolt 1.0.6 | Released |
 | Neo4j OGM 2.1.0.RC1 | 25th Nov ’16 | Neo4j 2.3.8/3.0.7, Bolt 1.0.6 | Released |
-| Spring Data Neo4j 4.2.0.RC1  (Ingalls) | 2nd Dec ’16 | Neo4j OGM 2.1.0.RC1 |  |
+| Spring Data Neo4j 4.2.0.RC1  (Ingalls) | 2nd Dec ’16 | Neo4j OGM 2.1.0.RC1 | Released |
 | Neo4j 3.1.0 | 13th Dec ’16 | | Released |
-| Spring Data Neo4j 4.1.6.RELEASE  (Hopper SR5) | 14th Dec ’16 | Neo4j OGM 2.0.6 |  |
-| Spring Boot 1.4.3.RELEASE | 15th Dec ’16 | Spring Data Neo4j 4.1.6.RELEASE |  |
-| Neo4j OGM 2.1.0 | 16th Dec ’16 |  Neo4J 2.3.8/3.0.7/3.1.0, Bolt 1.1.0 |  |
-| Spring Data Neo4j 4.2.0.RELEASE (Ingalls) | 19th Dec ’16 | Neo4j OGM 2.1.0  | |
-| Spring Boot 1.5.0.RC1 | 21st Dec ’16 | Spring Data Neo4j 4.2.0.RELEASE |  |
-| Spring Data Neo4j 5.0.0.M2 (Kay) | 4th Jan ’17 | Neo4j OGM 3.0.0.M1 | |
+| Spring Data Neo4j 4.1.6.RELEASE  (Hopper SR5) | 14th Dec ’16 | Neo4j OGM 2.0.6 | Released |
+| Spring Boot 1.4.3.RELEASE | 15th Dec ’16 | Spring Data Neo4j 4.1.6.RELEASE | Released |
+| Neo4j OGM 2.1.0 | 16th Dec ’16 |  Neo4J 2.3.8/3.0.7/3.1.0, Bolt 1.1.0 | Released |
+| Spring Boot 1.5.0.RC1 | 21st Dec ’16 | Spring Data Neo4j 4.2.0.RELEASE | Released |
+| Spring Data Neo4j 5.0.0.M2 (Kay) | 16th Jan ’17 | Neo4j OGM 3.0.0.M1 | |
+| Spring Data Neo4j 4.2.0.RELEASE (Ingalls) | 16th Jan ’17 | Neo4j OGM 2.1.1  | |
 | Spring Boot 1.5.0.RELEASE | 19th Jan ’17 | Spring Data Neo4j 4.2.0.RELEASE |  |
 | Spring Data Neo4j 5.0.0.RC1 (Kay) | 20 Mar ’17 | Neo4j OGM 3.0.0.RC1 | |
 | Spring Boot 2.0.0.M1 | 30th Mar ’17 | Spring Data Neo4j 5.0.0.RC1 |  |
