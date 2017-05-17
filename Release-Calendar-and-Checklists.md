@@ -91,6 +91,7 @@ SDN Release Checklist
 1. [ ] Notify Oliver that SDN is ready to be released via email/skype.
 1. [ ] Verify after 24 hours that the Spring Data build process has updated all the versions in `spring-data-neo4j/pom.xml`.
 1. [ ] Raise a JIRA and Update `spring-data-neo4j/pom.xml` to the latest snapshot release to continue commits on master.
+1. [ ] Update the [issue templates](https://github.com/neo4j-examples/neo4j-sdn-ogm-issue-report-template)
 
 
 
