@@ -49,6 +49,7 @@ Ticket Completion Checklist
 
 OGM Release Checklist
 ===
+A more up to date version [here](https://github.com/neo4j/neo4j-ogm/wiki/Release-Checklist). Todo : check consistence of these lists
 1. [ ] Verify `CHANGES.txt` has no missing entries (Check commit history).
 1. [ ] Generate and review the reference documentation for content and consistency with the new changes being made.
 1. [ ] Ensure the CI server successfully passes all builds: https://build.neohq.net. 
