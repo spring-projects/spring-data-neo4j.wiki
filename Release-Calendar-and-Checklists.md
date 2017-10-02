@@ -75,7 +75,7 @@ SDN Release Checklist
 1. [ ] Generate and review the reference documentation for content and consistency with the new changes being made. If required create a new JIRA and fix documentation.
 1. [ ] Go to:  https://jira.spring.io/browse/DATAGRAPH and select the version we're releasing and make sure every issue has status = Closed (Resolved won't do, must be Closed).  There is no need to update the change log as Oliver will do this as part of the release process.
 1. [ ] Go to:  https://jira.spring.io/browse/DATAGRAPH and create a task:  "Update OGM to version XXX”.  At this stage this is the only issue that should remain open.
-1. [ ] Update the date and version in `src/main/asciidoc/index.doc` and commit/push.
+1. [ ] Update the copyright date if necessary in `src/main/asciidoc/index.doc` and commit/push.
 1. [ ] Update the OGM version in `spring-data-neo4j/pom.xml` (the `<neo4j.ogm.version>` property) to the current OGM release if it hasn’t already been done so and commit/push. *This must be a stable release. No Snapshots!*
 1. [ ] Verify the correct version of Spring Data Commons is being used.
 1. [ ] Go to:  https://build.spring.io/browse/SPRINGDATA-DATAGRAPH and ensure the build passes.
